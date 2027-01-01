@@ -2029,7 +2029,7 @@ function generateBuild() {
 
   const rem = att.map((a) => L3(a.l));
   srcs.forEach((s, i) => { if (s.how === 'attach') rem.push(`${L3((SRC_TYPES.find((x) => x.id === s.type) || SRC_TYPES[0]).l)} (${i + 1})`); });
-  showResult(out.join('\n'), rem.length ? T[uiLang].reminder + rem.join('، ') : '');
+  showResult(out.join('\n'), rem.length ? T[uiLang].reminder + rem.join(uiLang === 'ar' ? '، ' : ', ') : '');
 }
 
 // ══════════════════════════════════════════
